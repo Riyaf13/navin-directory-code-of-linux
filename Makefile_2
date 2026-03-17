@@ -1,0 +1,12 @@
+CC=gcc
+
+pipe_5: pipe_5.c
+	$(CC) pipe_5.c -o pipe_5
+
+hello: hello.c
+	$(CC) hello.c -o hello
+
+clean:
+	rm -f  hello pipe_5 *.o
+
+

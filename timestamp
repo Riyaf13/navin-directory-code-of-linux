@@ -1,0 +1,8 @@
+today=$(date +%y%m%d_%H%M%S)
+
+echo "Enter file name:"
+read filename
+
+ls "$filename"
+
+echo "You entered: $filename"

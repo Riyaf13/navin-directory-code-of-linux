@@ -1,0 +1,8 @@
+source=/home/riya/CProg/navin
+file=$source/friend.C
+
+timestamp=$(date +%d%m%y_%h%m%s)
+
+tar -cvf backupC_$timestamp.tar $file
+
+echo " backup complete "

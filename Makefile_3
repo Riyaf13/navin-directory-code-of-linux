@@ -1,0 +1,13 @@
+CC=gcc
+all: pipe_5 hello
+
+pipe_5:pipe_5.c
+	$(CC)$< -o $@
+
+
+hello:hello.c
+	$(CC)$< -o $@
+%o:%c
+	gcc -c $<
+clean:
+	rm -f pipe_5 hello

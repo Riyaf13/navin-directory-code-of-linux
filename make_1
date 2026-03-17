@@ -1,0 +1,3 @@
+program:hello.c trial.c 
+gcc hello.c trial.c -o program
+

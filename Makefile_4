@@ -1,0 +1,23 @@
+CC=gcc
+
+hello:hello.c
+	$(CC)hello.c -o hello
+
+trial:pipe_5.c
+	$(CC)pipe_5.c -o pipe_5
+LIBS=-Lmysqlclient
+
+struct:struct.c
+	$(CC)struct.c -o struct$(LIBS)
+
+# ----- 2nd method -----by creating object file 
+#CC=gcc
+
+#struct: struct.o
+#	$(CC) struct.o -o struct -lmysqlclient
+
+#struct.o: struct.c
+#	$(CC) -c struct.c
+
+#clean:
+	#rm -f struct struct.o
